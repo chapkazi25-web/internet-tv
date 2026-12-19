@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://s.id/d9sEPG"
 #EXTINF:-1 tvg-chno="19" tvg-id="WABC-DT.us_locals1" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="Entertainment",ABC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTc3MTU4MDM3MTI6Y2RubGl2ZXR2LnR2OmYzN2U5YjNkYjdhMGViMDYuYmRmNzRjYTE4NzAwZjA0YjczMzY2YTUxNDUwNTc2N2FmNTdiYTI0NGViNGU1M2U5MzE1OWVlODAxMGU2YzQyMQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTc3MzM4MDQxMjE6Y2RubGl2ZXR2LnR2OjIwNGQzYjRjMzAyYzdhY2IuZjk1ZDYxNmZlZDBmMjM3NjZiZDg1ODE4YzNmMTA4NWY3MTc2MmM4ODMzNDc2MTQ0YTM4OThjNmE5ODI2NjVjZQ
 #EXTINF:-1 tvg-chno="20" tvg-id="plex.tv.ACCDN.plex" tvg-name="ACC Digital Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s124806_dark_360w_270h.png" group-title="Entertainment",ACC Digital Network
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/37d38805-03d5-45f5-b40d-4ec9524040e5/4.m3u8
 #EXTINF:-1 tvg-chno="21" tvg-id="ACE.TV.us2" tvg-name="ACE TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s137151_dark_360w_270h.png" group-title="Entertainment",ACE TV
@@ -12,14 +12,14 @@ http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 #EXTINF:-1 tvg-chno="24" tvg-id="BET.HD.us2" tvg-name="BET" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10051_dark_360w_270h.png" group-title="Entertainment",BET
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZGQ3OjE3OTc3MTU4MDQxMTM6Y2RubGl2ZXR2LnR2OmU5ZDE3N2FlMTEzZGZmNTQuOTZkY2Q0ZGE1ZmRmOTliYjlmNWEzMzNjNTFkOWRiZjhhMWY1NzgwZWE0NzJlODJmYzBmM2NmNzNlYjAwNDQ0NQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZGQ3OjE3OTc3MzM4MDQ1MjQ6Y2RubGl2ZXR2LnR2OjQ2YzIxMDAwMGE1ZjI5MWUuZTk5YWViZjliNTlhMmYzMDkzZjQ4OGIxNDJjNTRiZGVjOWQ1ZjIzMWZmNDllNjY2NmE3YmQxZGJlMjMwNzlkNg
 #EXTINF:-1 tvg-chno="25" tvg-id="plex.tv.Bounce.XL.plex" tvg-name="Bounce XL" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s120372_dark_360w_270h.png" group-title="Entertainment",Bounce XL
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/8e6ed441-f0dd-47af-804b-fc6a9c186932/4.m3u8
 #EXTINF:-1 tvg-chno="26" tvg-id="Bravo.(Pacific).us2" tvg-name="Bravo TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10057_dark_360w_270h.png" group-title="Entertainment",Bravo TV
 http://41.205.93.154/BRAVO/index.m3u8
 #EXTINF:-1 tvg-chno="27" tvg-id="WCBS-DT.us_locals1" tvg-name="CBS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10098_dark_360w_270h.png" group-title="Entertainment",CBS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTc3MTU4MDQzMTY6Y2RubGl2ZXR2LnR2OjMxMjEzMmEwNDQwYTk5NjAuZTY2NzRiMDk5YmIzNDZkOTc3OTFmMmFjMzhjMzk0OGQ0NDhiYjNkZmUzMDkyNmNiOWFkNDIwNGMzOTliODExOQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTc3MzM4MDQ2OTI6Y2RubGl2ZXR2LnR2OjdkOThjZjk2YmZkNmNmOTYuMGEyNmRjNWZmMDIyNjMyY2I1ZDg4NjMyMGNiMzE2OGNkNWE1ZWVkY2I4Nzg1Yzg3OWZkOWE3MzdiMzUyMGMyZg
 #EXTINF:-1 tvg-chno="28" tvg-id="CCTV-13.hk" tvg-name="CCTV-13" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch545_160_115" group-title="Entertainment",CCTV-13
 http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 tvg-chno="29" tvg-id="CHARGE!.us2" tvg-name="Charge!" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s102148_dark_360w_270h.png" group-title="Entertainment",Charge!
@@ -72,7 +72,7 @@ https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/in
 https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
 #EXTINF:-1 tvg-chno="53" tvg-id="WNBC-DT.us_locals1" tvg-name="NBC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10991_dark_360w_270h.png" group-title="Entertainment",NBC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTc3MTU4MDU0Mzg6Y2RubGl2ZXR2LnR2OjY1YTk3M2UxZjEzZjI4YjguMmVhYTM1OWQ3YjMzNGMxOWVjNjBkYmFkYzJkOWVlYmVkODMzYzY5YWVjZDZiNDA3MTc3ZTY0ZmFkYjE2Yzc1OA
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTc3MzM4MDU4NTI6Y2RubGl2ZXR2LnR2OmU4MmUwNmI3NjIxZjgyNDQuZDRmMWNhYThiNDhmNTFkZjZiMzA5MWJiOGJhYzc1NGVkZjU2ZDE2YjM4MzAzN2E2OGQzZDBhNTRlYTFhYzlmYQ
 #EXTINF:-1 tvg-chno="54" tvg-id="NHK.WORLD-JAPAN.fr" tvg-name="NHK World Japan" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s125272_dark_360w_270h.png" group-title="Entertainment",NHK World Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-chno="55" tvg-id="Oprah.Winfrey.Network.HD.us2" tvg-name="Oprah Winfrey Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s70387_dark_360w_270h.png" group-title="Entertainment",Oprah Winfrey Network
@@ -115,7 +115,7 @@ https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_356
 https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-chno="74" tvg-id="TV.ONE.HD.us2" tvg-name="TV ONE" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s35513_dark_360w_270h.png" group-title="Entertainment",TV ONE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTc3MTU4MDkzNzI6Y2RubGl2ZXR2LnR2OjMyN2RlZTQ5ZWViNzZiMTMuMjAzODJhOWMzOTIyNmRmYTUyZTUyYTNlZWM1NzEyZDhmMTliODgzOGU4ZWU1ZTY2N2Y0NjJkMzAyOTNhNmE2MA
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTc3MzM4MDk4NTE6Y2RubGl2ZXR2LnR2Ojg5OGExNmRjNWQ2NWE4ZGUuNGYwMTVkZjlkYjQxNjcxN2RhNGE4MWIyZjhjZTMzZDU0MmE3ZmRhYzAzZjEwMmNkMWM4ZTVjYzJjNmY3YzdiMQ
 #EXTINF:-1 tvg-chno="75" tvg-id="Universal.Action.us2" tvg-name="Universal Action" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s138446_dark_360w_270h.png" group-title="Entertainment",Universal Action
 https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-chno="76" tvg-id="Canal.Univisión.(Latinoamérica).sv" tvg-name="Univisión" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11118_dark_360w_270h.png" group-title="Entertainment",Univisión
