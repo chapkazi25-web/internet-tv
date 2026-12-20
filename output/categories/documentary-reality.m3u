@@ -19,20 +19,17 @@ http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 https://2-fss-2.streamhoster.com/pl_120/201950-2724904-1/playlist.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-id="History.HD.us2" tvg-name="History Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87679_dark_360w_270h.png" group-title="Documentary & Reality",History Channel
 http://212.5.144.156:8080/history/index.m3u8
-#EXTINF:-1 tvg-chno="11" tvg-id="History.HD.us2" tvg-name="History Channel (Alt)" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87679_dark_360w_270h.png" group-title="Documentary & Reality",History Channel (Alt)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfc6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmM2OjE3OTc3Njk4MDQ1NTU6Y2RubGl2ZXR2LnR2OmU4ZmIxZTI0YTE2Yjc0NTQuODk5YTgwYzRhMTcwYzNkZjNhNTU2NGVjODZhYWRkYjkzOTRiNTE0M2I3ZjI1MWYyNzQ2NjZkZWE4ZmQyYTUwZg
-#EXTINF:-1 tvg-chno="12" tvg-id="INSP.HD.us2" tvg-name="INSP" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11066_dark_360w_270h.png" group-title="Documentary & Reality",INSP
+#EXTINF:-1 tvg-chno="11" tvg-id="INSP.HD.us2" tvg-name="INSP" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11066_dark_360w_270h.png" group-title="Documentary & Reality",INSP
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts
-#EXTINF:-1 tvg-chno="13" tvg-id="Investigation.Discovery.HD.us2" tvg-name="Investigation Discovery" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16615_dark_360w_270h.png" group-title="Documentary & Reality",Investigation Discovery
+#EXTINF:-1 tvg-chno="12" tvg-id="Investigation.Discovery.HD.us2" tvg-name="Investigation Discovery" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16615_dark_360w_270h.png" group-title="Documentary & Reality",Investigation Discovery
 http://212.5.144.156:8080/id/index.m3u8
-#EXTINF:-1 tvg-chno="14" tvg-id="National.Geographic.HD.us2" tvg-name="Nat Geo" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s49438_dark_360w_270h.png" group-title="Documentary & Reality",Nat Geo
+#EXTINF:-1 tvg-chno="13" tvg-id="National.Geographic.HD.us2" tvg-name="Nat Geo" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s49438_dark_360w_270h.png" group-title="Documentary & Reality",Nat Geo
 http://212.5.144.156:8080/natgeo/index.m3u8
-#EXTINF:-1 tvg-chno="15" tvg-id="National.Geographic.Wild.HD.us2" tvg-name="Nat Geo Wild" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s86880_dark_360w_270h.png" group-title="Documentary & Reality",Nat Geo Wild
+#EXTINF:-1 tvg-chno="14" tvg-id="National.Geographic.Wild.HD.us2" tvg-name="Nat Geo Wild" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s86880_dark_360w_270h.png" group-title="Documentary & Reality",Nat Geo Wild
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
-#EXTINF:-1 tvg-chno="16" tvg-id="Science.Channel.HD.us2" tvg-name="Science Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s57390_dark_360w_270h.png" group-title="Documentary & Reality",Science Channel
+#EXTINF:-1 tvg-chno="15" tvg-id="Science.Channel.HD.us2" tvg-name="Science Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s57390_dark_360w_270h.png" group-title="Documentary & Reality",Science Channel
 https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8
-#EXTINF:-1 tvg-chno="17" tvg-id="TLC.HD.(US).us2" tvg-name="TLC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s122757_dark_360w_270h.png" group-title="Documentary & Reality",TLC
-https://tvsen6.aynaott.com/tlc_hd/index.m3u8
-#EXTINF:-1 tvg-chno="18" tvg-id="Vice.HD.us2" tvg-name="VICE TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18822_dark_360w_270h.png" group-title="Documentary & Reality",VICE TV
+#EXTINF:-1 tvg-chno="16" tvg-id="TLC.HD.(US).us2" tvg-name="TLC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s122757_dark_360w_270h.png" group-title="Documentary & Reality",TLC
+https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8
+#EXTINF:-1 tvg-chno="17" tvg-id="Vice.HD.us2" tvg-name="VICE TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18822_dark_360w_270h.png" group-title="Documentary & Reality",VICE TV
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
