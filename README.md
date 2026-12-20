@@ -1,18 +1,23 @@
 # 📺 IPTV Playlist
 
-## Playlist Log @ 2026-12-20 18:46 UTC
+## Playlist Log @ 2026-12-20 23:48 UTC
 
-### ✅ Active Streams: 224
-❌ Dead Streams: 10
+### ✅ Active Streams: 193
+❌ Dead Streams: 15
 
-_Skipped 476 dead live-event streams — event links expire when the match ends._
+_Skipped 451 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
+| [Discovery Channel](http://212.5.144.156:8080/discovery/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [History Channel](http://212.5.144.156:8080/history/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [Investigation Discovery](http://212.5.144.156:8080/id/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [Nat Geo](http://212.5.144.156:8080/natgeo/index.m3u8) | Documentary & Reality | HTTP Error (403) |
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
 | [MeTV](http://12.186.20.98:5004/auto/v30.3) | Entertainment | HTTP Error (503) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
-| [Telemundo Internacional](http://45.70.168.162:80/play/a01k/index.m3u8) | Entertainment | URL Error (timed out) |
+| [Disney Channel](http://212.5.144.156:8080/disney/index.m3u8) | Kids & Family | HTTP Error (403) |
+| [Nick Jr](http://212.5.144.156:8080/nickjr/index.m3u8) | Kids & Family | HTTP Error (403) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
 | [ESPN](https://cache0.wonvt.st/live/0xq7oyj0dzt67w1immdya/master.m3u8) | Sports | HTTP Error (403) |
@@ -39,11 +44,11 @@ output/categories/<category>.m3u
 | Documentary & Reality | 17 |
 | Entertainment | 59 |
 | Kids & Family | 10 |
-| Live - American Football | 83 |
-| Live - Basketball | 1 |
-| Live - Hockey | 16 |
-| Live - Other Events | 207 |
-| Live - Soccer | 228 |
+| Live - American Football | 58 |
+| Live - Basketball | 20 |
+| Live - Hockey | 33 |
+| Live - Other Events | 179 |
+| Live - Soccer | 194 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
