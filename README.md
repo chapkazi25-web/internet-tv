@@ -1,55 +1,27 @@
 # 📺 IPTV Playlist
 
-## Playlist Log @ 2026-12-21 22:12 UTC
+## Playlist Log @ 2026-12-22 09:29 UTC
 
-### ✅ Active Streams: 149
-❌ Dead Streams: 41
+### ✅ Active Streams: 173
+❌ Dead Streams: 13
 
-_Skipped 170 dead live-event streams — event links expire when the match ends._
+_Skipped 209 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
-| [Animal Planet](http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8) | Documentary & Reality | Timeout |
-| [Cooking Channel](http://23.237.104.106:8080/USA_COOKING/index.m3u8) | Documentary & Reality | Timeout |
-| [Destination America](http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8) | Documentary & Reality | Timeout |
-| [Food Network](http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8) | Documentary & Reality | HTTP Error (404) |
-| [Nat Geo Wild](http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8) | Documentary & Reality | Timeout |
-| [VICE TV](http://23.237.104.106:8080/USA_VICETV/index.m3u8) | Documentary & Reality | HTTP Error (404) |
-| [American Heroes Channel](http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8) | Entertainment | Timeout |
-| [BBC America](http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8) | Entertainment | Timeout |
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
-| [CMT](http://23.237.104.106:8080/USA_CMT/index.m3u8) | Entertainment | Timeout |
-| [Comedy Central](http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8) | Entertainment | Timeout |
-| [CW](http://23.237.104.106:8080/USA_WGN/index.m3u8) | Entertainment | HTTP Error (404) |
-| [FXX](http://23.237.104.27:8080/USA_FXX/index.m3u8) | Entertainment | HTTP Error (404) |
-| [IFC](http://23.237.104.106:8080/USA_IFC/index.m3u8) | Entertainment | Timeout |
-| [MeTV](http://12.186.20.98:5004/auto/v30.3) | Entertainment | HTTP Error (503) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
-| [Oprah Winfrey Network](http://23.237.104.106:8080/USA_OWN/index.m3u8) | Entertainment | Timeout |
-| [Syfy](http://23.237.104.106:8080/USA_SYFY/index.m3u8) | Entertainment | HTTP Error (404) |
 | [Telemundo](https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8) | Entertainment | HTTP Error (403) |
-| [Boomerang](http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8) | Kids & Family | HTTP Error (404) |
-| [Nickelodeon](http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8) | Kids & Family | HTTP Error (404) |
-| [Cinemax Classics](http://23.237.104.106:8080/USA_5STARMAX/index.m3u8) | Movies & Premium | HTTP Error (404) |
-| [Hallmark Channel](http://23.237.104.27:8080/USA_HALLMARK/index.m3u8) | Movies & Premium | HTTP Error (404) |
-| [Lifetime Movie Network](http://23.237.104.27:8080/USA_LMN/index.m3u8) | Movies & Premium | HTTP Error (404) |
-| [Paramount Network](http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8) | Movies & Premium | Timeout |
-| [MTV](http://23.237.104.106:8080/USA_MTV/index.m3u8) | Music | Timeout |
-| [MTV Live](http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8) | Music | HTTP Error (404) |
+| [MTV](http://23.237.104.106:8080/USA_MTV/index.m3u8) | Music | HTTP Error (404) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
-| [Big Ten Network](http://23.237.104.106:8080/USA_BTN/index.m3u8) | Sports | Timeout |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
 | [ESPN](https://cache0.wonvt.st/live/0xq7oyj0dzt67w1immdya/master.m3u8) | Sports | HTTP Error (403) |
-| [Outdoor Channel](http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8) | Sports | Timeout |
-| [SEC Network](http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8) | Sports | Timeout |
 | [Sky Sports Action](http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8) | Sports | HTTP Error (404) |
 | [Sky Sports F1](http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8) | Sports | HTTP Error (404) |
 | [Sky Sports Premier League](http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8) | Sports | HTTP Error (404) |
-| [Tennis Channel](http://23.237.104.106:8080/USA_TENNIS/index.m3u8) | Sports | Timeout |
 | [TSN 1](https://tvsen5.aynaott.com/tsn1/index.m3u8) | Sports | HTTP Error (404) |
 | [TSN 2](https://tvsen5.aynaott.com/tsn2/index.m3u8) | Sports | HTTP Error (404) |
 | [TSN 5](https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8) | Sports | HTTP Error (403) |
-| [YES Network](http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8) | Sports | HTTP Error (404) |
 
 ---
 
@@ -70,10 +42,11 @@ output/categories/<category>.m3u
 | Documentary & Reality | 17 |
 | Entertainment | 59 |
 | Kids & Family | 10 |
-| Live - American Football | 8 |
-| Live - Hockey | 13 |
-| Live - Other Events | 112 |
-| Live - Soccer | 52 |
+| Live - American Football | 34 |
+| Live - Basketball | 32 |
+| Live - Hockey | 29 |
+| Live - Other Events | 102 |
+| Live - Soccer | 23 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
