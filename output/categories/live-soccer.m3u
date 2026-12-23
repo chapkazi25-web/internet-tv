@@ -1,85 +1,61 @@
 #EXTM3U url-tvg="https://s.id/d9sEPG"
-#EXTINF:-1 tvg-chno="253" tvg-id="Live.Event.us" tvg-name="[Liga MX Femenil - Final] América vs Monterrey | Canal 9 MX (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Liga MX Femenil - Final] América vs Monterrey | Canal 9 MX (STRMXHD)
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=canal9mx
+#EXTINF:-1 tvg-chno="184" tvg-id="Live.Event.us" tvg-name="[Euroliga] Dubai Basketball vs Panathinaikos | DSports Plus (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Euroliga] Dubai Basketball vs Panathinaikos | DSports Plus (STRMXHD)
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=dsportsplus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=f87009489de62e9e3d7b89f80ea3273bbcae1d7f-f3-1798032610-1797978610
-#EXTINF:-1 tvg-chno="254" tvg-id="Live.Event.us" tvg-name="[Liga MX Femenil - Final] América vs Monterrey | TUDN MX (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Liga MX Femenil - Final] América vs Monterrey | TUDN MX (STRMXHD)
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=tudnmx
+https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=23bfd1070f59be465bb98cefda0196a025051976-29-1798099207-1798045207
+#EXTINF:-1 tvg-chno="185" tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Liga 2] Portimonense vs Lusitania FC (FAWA)" tvg-logo="https://files.catbox.moe/s7w0we.png" group-title="Live - Soccer",[Portugal Liga 2] Portimonense vs Lusitania FC (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/tudnmx/index.m3u8?token=5949cd727d33ea5e4a2f13f6708f9b9c9e4bcbea-37-1798032608-1797978608
-#EXTINF:-1 tvg-chno="255" tvg-id="Live.Event.us" tvg-name="[Liga MX Femenil - Final] América vs Monterrey | TUDN USA (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Liga MX Femenil - Final] América vs Monterrey | TUDN USA (STRMXHD)
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=tudn_usa
+http://193.47.62.41/hls/F555.m3u8
+#EXTINF:-1 tvg-chno="186" tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Liga 2] Tondela vs Benfica B (FAWA)" tvg-logo="https://files.catbox.moe/s7w0we.png" group-title="Live - Soccer",[Portugal Liga 2] Tondela vs Benfica B (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=7602c7706df67a724ef82a97cbb32c9210651050-29-1798032609-1797978609
-#EXTINF:-1 tvg-chno="256" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América Femenil vs Monterrey Femenil | Español 1 (LA18)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live - Soccer",[Liga MX Femenil] América Femenil vs Monterrey Femenil | Español 1 (LA18)
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=canal5
+http://193.47.62.50/hls/LFFFAAAQAA.m3u8
+#EXTINF:-1 tvg-chno="187" tvg-id="Soccer.Dummy.us" tvg-name="[Primera División] Alajuelense vs Cartaginés | FUTV (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live - Soccer",[Primera División] Alajuelense vs Cartaginés | FUTV (TVF90)
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=futv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://bgvnzw5k.fubo18.com/canal5/mono.m3u8?token=365fb70c956d308702a26a872322d03046e87db4-81-1798006507-1797988507
-#EXTINF:-1 tvg-chno="257" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América Femenil vs Monterrey Femenil | Español 2 (LA18)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live - Soccer",[Liga MX Femenil] América Femenil vs Monterrey Femenil | Español 2 (LA18)
-#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=tudn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://y2fzdgxl.fubo18.com/tudn/mono.m3u8?token=ec0af5515a5d305aaba07f87f51ee4017ffcf2a5-bc-1798006508-1797988508
-#EXTINF:-1 tvg-chno="258" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América vs Monterrey / Final-Vuelta 2 (STP)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live - Soccer",[Liga MX Femenil] América vs Monterrey / Final-Vuelta 2 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=tudn_usa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com:443/tudn_usa/mono.m3u8?token=76a1c7dd97c6e8362186e496ee216139da26ed9c-7a-1798001106-1797983106
-#EXTINF:-1 tvg-chno="259" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América vs Monterrey / Final-Vuelta 2 (STRM85X)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live - Soccer",[Liga MX Femenil] América vs Monterrey / Final-Vuelta 2 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=tudnus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/tudnus/mono.m3u8?token=8eb06498e55dbee8e351f1b37a21bfc97f8ad3cc-2f-1798001106-1797983106
-#EXTINF:-1 tvg-chno="260" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América vs Monterrey | Canal 5 MX (TVF90)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live - Soccer",[Liga MX Femenil] América vs Monterrey | Canal 5 MX (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=canal5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://8.ftlly.com:443/canal5/mono.m3u8?token=8a97f772648dfa4c5314a7341ff152a98e1dac70-b2-1798001107-1797983107
-#EXTINF:-1 tvg-chno="261" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América vs Monterrey | TUDN USA (TVF90)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live - Soccer",[Liga MX Femenil] América vs Monterrey | TUDN USA (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=tudn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://9.ftlly.com:443/tudn/mono.m3u8?token=5f07c00ec5fc396ec0e74e7c4ef94d718c44900c-68-1798001108-1797983108
-#EXTINF:-1 tvg-chno="262" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América vs Monterrey | TUDN USA | HD (TVF90)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live - Soccer",[Liga MX Femenil] América vs Monterrey | TUDN USA | HD (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=tudn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://8.ftlly.com:443/tudn/mono.m3u8?token=f6c0642c77e8d0dc9f57f50d836fe1ba1ef480c1-2b-1798001108-1797983108
-#EXTINF:-1 tvg-chno="263" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América vs Monterrey | TUDN USA | OP2 (TVF90)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live - Soccer",[Liga MX Femenil] América vs Monterrey | TUDN USA | OP2 (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=tudn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://13.ftlly.com:443/tudn/mono.m3u8?token=013b6070711bab9f80a20deeff13d496b0313a91-fd-1798001108-1797983108
-#EXTINF:-1 tvg-chno="264" tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América vs Monterrey | TUDN USA | OP3 (TVF90)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live - Soccer",[Liga MX Femenil] América vs Monterrey | TUDN USA | OP3 (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=tudn
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://6.ftlly.com:443/tudn/mono.m3u8?token=83d1e2efe21b49313b99c10cd0050035fd9b4e8f-e3-1798001108-1797983108
-#EXTINF:-1 tvg-chno="265" tvg-id="Live.Event.us" tvg-name="[Liga Nacional Básquet] Lanús vs San Lorenzo | TyC Sports (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Liga Nacional Básquet] Lanús vs San Lorenzo | TyC Sports (STRMXHD)
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=tycsports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/tycsports/index.m3u8?token=0e0239c7b506d33adfd26a30193a2a34d2889530-ee-1798032608-1797978608
-#EXTINF:-1 tvg-chno="266" tvg-id="Live.Event.us" tvg-name="[Liga Profesional de Béisbol] Caimanes de Barranquilla vs Leones BBC | ESPN 5 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Liga Profesional de Béisbol] Caimanes de Barranquilla vs Leones BBC | ESPN 5 (STRMXHD)
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/espn5/index.m3u8?token=eae3830e40b5a0f3b42506fdec63ddd7faec1250-ef-1798032606-1797978606
-#EXTINF:-1 tvg-chno="267" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Estoril 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Sporting CP vs Estoril 1 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=dsports2cl
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/dsports2cl/mono.m3u8?token=5aecdeab4892dbe5415713fc63498b75d3339a5a-86-1798001105-1797983105
-#EXTINF:-1 tvg-chno="268" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Estoril 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Sporting CP vs Estoril 2 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=dsports2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/dsports2/mono.m3u8?token=cb39fbc945fae8b9e64344457595189d32dc8a3c-89-1798001105-1797983105
-#EXTINF:-1 tvg-chno="269" tvg-id="Live.Event.us" tvg-name="[Supercopa Arabia Saudita - Final] Al Nassr vs Al Ahli | FOX Deportes USA (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa Arabia Saudita - Final] Al Nassr vs Al Ahli | FOX Deportes USA (STRMXHD)
+https://11.ftlly.com:443/futv/mono.m3u8?token=8621086d0a7c194e7763a707ab946864d50674d1-57-1798067705-1798049705
+#EXTINF:-1 tvg-chno="188" tvg-id="Live.Event.us" tvg-name="[Supercopa Arabia Saudita - Final] Al Nassr vs Al Ahli | FOX Deportes USA (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa Arabia Saudita - Final] Al Nassr vs Al Ahli | FOX Deportes USA (STRMXHD)
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=abb3538368876724d62596a03efad76ab0661b6d-6c-1798029007-1797975007
-#EXTINF:-1 tvg-chno="270" tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia] Inter vs Lazio / Final 2 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Italia] Inter vs Lazio / Final 2 (STRM85X)
+https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=2343261c38271115c37967297db516142c1ea116-21-1798099208-1798045208
+#EXTINF:-1 tvg-chno="189" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STP)
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=foxone1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://93.domhsd.com:443/foxone1/mono.m3u8?token=2614185c4ae81186cc6ad90be7548bc27854564e-a3-1798062305-1798044305
+#EXTINF:-1 tvg-chno="190" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=d43ccf664caa9bd16eff3871279f408fd565c41a-5d-1798001105-1797983105
-#EXTINF:-1 tvg-chno="271" tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia] Inter vs Lazio / Final 3 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Italia] Inter vs Lazio / Final 3 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=telemundo
+https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=ed3a81ec628c1ad90446d73d31f1eb1bcccbe2cf-a2-1798058704-1798040704
+#EXTINF:-1 tvg-chno="191" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 2 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 2 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=55ae894ff7aaf1be6b89b3dd203493455ceef94f-39-1798001105-1797983105
-#EXTINF:-1 tvg-chno="272" tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia] Inter vs Lazio / Final 4 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Italia] Inter vs Lazio / Final 4 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=universo
+https://99.envivos85x.beer:443/foxdeportes/mono.m3u8?token=467a1d6f96ad5c7441e789324d871386f56ccb20-9e-1798058704-1798040704
+#EXTINF:-1 tvg-chno="192" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 3 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 3 (STRM85X)
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=fox2usa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/universo/mono.m3u8?token=a3f765ca17af937354f5bcddf0b2863a92f074d4-40-1798001105-1797983105
-#EXTINF:-1 tvg-chno="273" tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia] Inter vs Lazio / Final 5 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Italia] Inter vs Lazio / Final 5 (STRM85X)
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=dsportspe
+https://99.envivos85x.beer:443/fox2usa/mono.m3u8?token=e8f6ad5a22780eb756458aa88605e106d9dedc10-bd-1798058704-1798040704
+#EXTINF:-1 tvg-chno="193" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | FOX Deportes (TVF90)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | FOX Deportes (TVF90)
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/dsportspe/mono.m3u8?token=ece2bcfc4b65768c165fae4fd1207415729038fa-29-1798001105-1797983105
+https://12.ftlly.com:443/foxdeportes/mono.m3u8?token=fb55463a4a33df08d29d7f51501b2f8321eb68aa-87-1798067705-1798049705
+#EXTINF:-1 tvg-chno="194" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | FOX Deportes | HD (TVF90)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | FOX Deportes | HD (TVF90)
+#EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=foxdeportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://2.ftlly.com:443/foxdeportes/mono.m3u8?token=31185fcbb1d11a54b2d35d4af4cd78f9caa08e67-a8-1798067706-1798049706
+#EXTINF:-1 tvg-chno="195" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | FOX Deportes | OP2 (TVF90)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | FOX Deportes | OP2 (TVF90)
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=foxdeportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://9.ftlly.com:443/foxdeportes/mono.m3u8?token=3bdbfd89e692b56c1e3e687e0069636898edc9b0-bd-1798067706-1798049706
+#EXTINF:-1 tvg-chno="196" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | FOX Deportes | OP3 (TVF90)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | FOX Deportes | OP3 (TVF90)
+#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=foxdeportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://6.ftlly.com:443/foxdeportes/mono.m3u8?token=fb1defa9d079116c93447299504d16b9b49b3e89-38-1798067706-1798049706
+#EXTINF:-1 tvg-chno="197" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | Fox Sports 2 USA (TVF90)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | Fox Sports 2 USA (TVF90)
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=foxsports2_usa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://4.ftlly.com:443/foxsports2_usa/mono.m3u8?token=295a36c9cb2754c786f0ba5d935d854c4b182fd8-83-1798067707-1798049707
+#EXTINF:-1 tvg-chno="198" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | Fox Sports 2 USA | OP2 (TVF90)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al-Ahli vs Al Nassr | Fox Sports 2 USA | OP2 (TVF90)
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=foxsports2_usa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://14.ftlly.com:443/foxsports2_usa/mono.m3u8?token=d81dcafae64b5899287390abd7182d9a174d1a96-8e-1798067707-1798049707
