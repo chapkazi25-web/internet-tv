@@ -1,25 +1,17 @@
 #EXTM3U url-tvg="https://s.id/d9sEPG"
-#EXTINF:-1 tvg-chno="247" tvg-id="Live.Event.us" tvg-name="[Euroliga] Dubai Basketball vs Panathinaikos | DSports Plus (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Euroliga] Dubai Basketball vs Panathinaikos | DSports Plus (STRMXHD)
-#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=dsportsplus
+#EXTINF:-1 tvg-chno="224" tvg-id="Soccer.Dummy.us" tvg-name="[Primera División] LD Alajuelense vs CS Cartagines | Español 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live - Soccer",[Primera División] LD Alajuelense vs CS Cartagines | Español 1 (LA18)
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=futv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=23bfd1070f59be465bb98cefda0196a025051976-29-1798099207-1798045207
-#EXTINF:-1 tvg-chno="248" tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Liga 2] Tondela vs Benfica B (FAWA)" tvg-logo="https://files.catbox.moe/s7w0we.png" group-title="Live - Soccer",[Portugal Liga 2] Tondela vs Benfica B (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.48/hls/LFFFAAAQAA.m3u8
-#EXTINF:-1 tvg-chno="249" tvg-id="Live.Event.us" tvg-name="[Supercopa Arabia Saudita - Final] Al Nassr vs Al Ahli | FOX Deportes USA (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa Arabia Saudita - Final] Al Nassr vs Al Ahli | FOX Deportes USA (STRMXHD)
-#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=2343261c38271115c37967297db516142c1ea116-21-1798099208-1798045208
-#EXTINF:-1 tvg-chno="250" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STRM85X)
+https://ewvz.fubo18.com/futv/mono.m3u8?token=fb51c9a7a52e78862d84cb4d8ac4ec1f59e8d69e-a4-1798092907-1798074907
+#EXTINF:-1 tvg-chno="225" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=7d37cf3689ac39fc5012087b46dd6248c35e3020-59-1798078505-1798060505
-#EXTINF:-1 tvg-chno="251" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 2 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 2 (STRM85X)
+https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=d0bf7873443b2dae3769939b74088b32f34b66b2-27-1798098305-1798080305
+#EXTINF:-1 tvg-chno="226" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 2 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 2 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxdeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/foxdeportes/mono.m3u8?token=43c6b80502a4f3579371d31e4bbc5a16957222e1-3d-1798078505-1798060505
-#EXTINF:-1 tvg-chno="252" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 3 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 3 (STRM85X)
+https://99.envivos85x.beer:443/foxdeportes/mono.m3u8?token=f7494e0c78e76579f5a4b99dea5c560eb11ab7d2-10-1798098305-1798080305
+#EXTINF:-1 tvg-chno="227" tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 3 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 3 (STRM85X)
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=fox2usa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://99.envivos85x.beer:443/fox2usa/mono.m3u8?token=44ea1a494e5fb36fa46bc17912fde72685658d3a-7c-1798078505-1798060505
+https://99.envivos85x.beer:443/fox2usa/mono.m3u8?token=371174697a32587c85e1951eaca3175792dc9be1-58-1798098305-1798080305
