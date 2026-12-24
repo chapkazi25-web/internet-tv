@@ -1,16 +1,16 @@
 # 📺 IPTV Playlist
 
-## Playlist Log @ 2026-12-23 20:08 UTC
+## Playlist Log @ 2026-12-24 00:43 UTC
 
-### ✅ Active Streams: 182
+### ✅ Active Streams: 218
 ❌ Dead Streams: 13
 
-_Skipped 92 dead live-event streams — event links expire when the match ends._
+_Skipped 110 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
-| [Circle Country](https://circle-klowdtv.amagi.tv/playlist.m3u8) | Documentary & Reality | HTTP Error (403) |
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
+| [MeTV](http://12.186.20.98:5004/auto/v30.3) | Entertainment | HTTP Error (503) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [Telemundo](https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8) | Entertainment | HTTP Error (403) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
@@ -42,12 +42,11 @@ output/categories/<category>.m3u
 | Documentary & Reality | 17 |
 | Entertainment | 59 |
 | Kids & Family | 10 |
-| Live - American Football | 3 |
-| Live - Basketball | 6 |
+| Live - American Football | 5 |
+| Live - Basketball | 55 |
 | Live - Hockey | 11 |
-| Live - Other Events | 75 |
-| Live - Racing | 2 |
-| Live - Soccer | 15 |
+| Live - Other Events | 89 |
+| Live - Soccer | 6 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
