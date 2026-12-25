@@ -1,11 +1,11 @@
 # 📺 IPTV Playlist
 
-## Playlist Log @ 2026-12-25 09:26 UTC
+## Playlist Log @ 2026-12-25 20:03 UTC
 
-### ✅ Active Streams: 162
+### ✅ Active Streams: 163
 ❌ Dead Streams: 13
 
-_Skipped 43 dead live-event streams — event links expire when the match ends._
+_Skipped 42 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
