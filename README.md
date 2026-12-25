@@ -1,11 +1,11 @@
 # 📺 IPTV Playlist
 
-## Playlist Log @ 2026-12-24 20:12 UTC
+## Playlist Log @ 2026-12-25 00:38 UTC
 
-### ✅ Active Streams: 159
-❌ Dead Streams: 20
+### ✅ Active Streams: 155
+❌ Dead Streams: 21
 
-_Skipped 39 dead live-event streams — event links expire when the match ends._
+_Skipped 42 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
@@ -13,6 +13,7 @@ _Skipped 39 dead live-event streams — event links expire when the match ends._
 | [Comedy Central](http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8) | Entertainment | URL Error (timed out) |
 | [FX](http://23.237.104.27:8080/USA_FX/index.m3u8) | Entertainment | URL Error (timed out) |
 | [FXX](http://23.237.104.27:8080/USA_FXX/index.m3u8) | Entertainment | URL Error (timed out) |
+| [MeTV](http://12.186.20.98:5004/auto/v30.3) | Entertainment | HTTP Error (503) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [Telemundo](https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8) | Entertainment | HTTP Error (403) |
 | [Nickelodeon](http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8) | Kids & Family | URL Error (timed out) |
