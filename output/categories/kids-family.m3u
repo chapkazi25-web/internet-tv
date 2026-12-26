@@ -1,21 +1,23 @@
 #EXTM3U url-tvg="https://s.id/d9sEPG"
-#EXTINF:-1 tvg-chno="77" tvg-id="AdultSwim.com.Cartoon.Network.us2" tvg-name="Adult Swim" tvg-logo="https://images.open-epg.com/x929.png" group-title="Kids & Family",Adult Swim
+#EXTINF:-1 tvg-chno="78" tvg-id="AdultSwim.com.Cartoon.Network.us2" tvg-name="Adult Swim" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/adult-swim-us.png" group-title="Kids & Family",Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-chno="78" tvg-id="Boomerang.us2" tvg-name="Boomerang" tvg-logo="https://dtil.tmsimg.com/assets/s21883_ll_h15_ab.png?w=360&h=270" group-title="Kids & Family",Boomerang
+#EXTINF:-1 tvg-chno="79" tvg-id="Boomerang.us2" tvg-name="Boomerang" tvg-logo="https://dtil.tmsimg.com/assets/s21883_ll_h15_ab.png?w=512&h=270" group-title="Kids & Family",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
-#EXTINF:-1 tvg-chno="79" tvg-id="BUZZR.Stream.us2" tvg-name="Buzzr" tvg-logo="https://dtil.tmsimg.com/assets/s93430_ll_h15_ab.png?w=360&h=270" group-title="Kids & Family",Buzzr
+#EXTINF:-1 tvg-chno="80" tvg-id="BUZZR.Stream.us2" tvg-name="Buzzr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/buzzr-us.png" group-title="Kids & Family",Buzzr
 https://buzzrota-ono.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 tvg-chno="80" tvg-id="Cartoon.Network.HD.us2" tvg-name="Cartoon Network" tvg-logo="https://dtil.tmsimg.com/assets/s60048_ll_h15_ac.png?w=360&h=270" group-title="Kids & Family",Cartoon Network
+#EXTINF:-1 tvg-chno="81" tvg-id="Cartoon.Network.HD.us2" tvg-name="Cartoon Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cartoon-network-us.png" group-title="Kids & Family",Cartoon Network
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
-#EXTINF:-1 tvg-chno="81" tvg-id="COZI.TV.us2" tvg-name="COZI TV" tvg-logo="http://dtil.tmsimg.com/assets/s78851_ll_h15_ab.png?w=360&amp;h=270" group-title="Kids & Family",COZI TV
+#EXTINF:-1 tvg-chno="82" tvg-id="COZI.TV.us2" tvg-name="COZI TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cozi-tv-us.png" group-title="Kids & Family",COZI TV
 http://173.225.32.123/Cozi-2358/index.m3u8
-#EXTINF:-1 tvg-chno="82" tvg-id="Disney.Channel.HD.us2" tvg-name="Disney Channel" tvg-logo="http://dtil.tmsimg.com/assets/s59684_ll_h15_ae.png?w=360&amp;h=270" group-title="Kids & Family",Disney Channel
-http://212.5.144.156:8080/disney/index.m3u8
-#EXTINF:-1 tvg-chno="83" tvg-id="Disney.Junior.HD.us2" tvg-name="Disney Junior" tvg-logo="http://dtil.tmsimg.com/assets/s74885_ll_h15_ac.png?w=360&amp;h=270" group-title="Kids & Family",Disney Junior
+#EXTINF:-1 tvg-chno="83" tvg-id="Disney.Channel.HD.us2" tvg-name="Disney Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/disney-channel-us.png" group-title="Kids & Family",Disney Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+#EXTINF:-1 tvg-chno="84" tvg-id="Disney.Junior.HD.us2" tvg-name="Disney Junior" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/disney-jr-us.png" group-title="Kids & Family",Disney Junior
 https://tvsen5.aynaott.com/disney/index.m3u8
-#EXTINF:-1 tvg-chno="84" tvg-id="Nick.Jr.HD.us2" tvg-name="Nick Jr" tvg-logo="http://dtil.tmsimg.com/assets/s82649_ll_h15_ad.png?w=360&amp;h=270" group-title="Kids & Family",Nick Jr
+#EXTINF:-1 tvg-chno="85" tvg-id="Disney.XD.HD.us2" tvg-name="Disney XD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/disney-xd-us.png" group-title="Kids & Family",Disney XD
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+#EXTINF:-1 tvg-chno="86" tvg-id="Nick.Jr.HD.us2" tvg-name="Nick Jr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nick-jr-us.png" group-title="Kids & Family",Nick Jr
 http://212.5.144.156:8080/nickjr/index.m3u8
-#EXTINF:-1 tvg-chno="85" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="http://dtil.tmsimg.com/assets/s59432_ll_h15_ac.png?w=360&amp;h=270" group-title="Kids & Family",Nickelodeon
+#EXTINF:-1 tvg-chno="87" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nickelodeon-us.png" group-title="Kids & Family",Nickelodeon
 http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-chno="86" tvg-id="Nicktoons.us2" tvg-name="Nicktoons" tvg-logo="https://images.open-epg.com/18924582.png" group-title="Kids & Family",Nicktoons
+#EXTINF:-1 tvg-chno="88" tvg-id="Nicktoons.us2" tvg-name="Nicktoons" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nick-toons-us.png" group-title="Kids & Family",Nicktoons
 http://41.205.93.154/NICKTOONS/index.m3u8
