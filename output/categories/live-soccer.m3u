@@ -1,5 +1,9 @@
 #EXTM3U url-tvg="https://s.id/d9sEPG"
-#EXTINF:-1 tvg-chno="321" tvg-id="Soccer.Dummy.us" tvg-name="[Primera División] Cartaginés vs Alajuelense | FUTV (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live - Soccer",[Primera División] Cartaginés vs Alajuelense | FUTV (TVF90)
+#EXTINF:-1 tvg-chno="307" tvg-id="Soccer.Dummy.us" tvg-name="[Primera División] Cartaginés vs Alajuelense | FUTV (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live - Soccer",[Primera División] Cartaginés vs Alajuelense | FUTV (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=futv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://12.ftlly.com:443/futv/mono.m3u8?token=55455a2c3f5368fb098daf5f371cd8ec53abaf4a-c2-1798335905-1798317905
+https://2.ftlly.com:443/futv/mono.m3u8?token=8dddb63bb9000127342faedf0420e40abd626dc4-53-1798355705-1798337705
+#EXTINF:-1 tvg-chno="308" tvg-id="Soccer.Dummy.us" tvg-name="[Primera División] CS Cartagines vs LD Alajuelense | Español 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live - Soccer",[Primera División] CS Cartagines vs LD Alajuelense | Español 1 (LA18)
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=futv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://ym9yzq.fubo18.com/futv/mono.m3u8?token=8e59bcb5352795039e7785f6d98ee0f2eca32b8a-82-1798352107-1798334107

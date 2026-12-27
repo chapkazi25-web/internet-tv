@@ -1,18 +1,21 @@
 # 📺 IPTV Playlist
 
-## Playlist Log @ 2026-12-26 23:58 UTC
+## Playlist Log @ 2026-12-27 09:22 UTC
 
-### ✅ Active Streams: 209
-❌ Dead Streams: 7
+### ✅ Active Streams: 203
+❌ Dead Streams: 10
 
-_Skipped 191 dead live-event streams — event links expire when the match ends._
+_Skipped 192 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
-| [History Channel](https://cache0.wonvt.st/live/00l9cyk0hoy9rx0kp05s0/master.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [Investigation Discovery](http://212.5.144.156:8080/id/index.m3u8) | Documentary & Reality | HTTP Error (403) |
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
-| [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
+| [CNN](https://p9.usnlive.com/stream/cnn.m3u8) | News & Weather | URL Error (Name or service not known) |
+| [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
+| [Fox News](https://p9.usnlive.com/stream/foxnews.m3u8) | News & Weather | URL Error (Name or service not known) |
+| [MS NOW](https://p9.usnlive.com/stream/msnbc.m3u8) | News & Weather | URL Error (Name or service not known) |
 | [SportsNet New York](https://cache0.wonvt.st/live/0hiq6c61a1o18r1kmwr4v/master.m3u8) | Sports | HTTP Error (403) |
 | [TSN 3](https://cache0.wonvt.st/live/165ku6e0bww1fs0ol7svn/master.m3u8) | Sports | HTTP Error (403) |
 | [TSN 5](https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8) | Sports | HTTP Error (403) |
@@ -33,18 +36,18 @@ output/categories/<category>.m3u
 
 | Category | Channels |
 | --- | ---: |
-| Documentary & Reality | 16 |
-| Entertainment | 61 |
+| Documentary & Reality | 17 |
+| Entertainment | 66 |
 | Kids & Family | 11 |
-| Live - American Football | 39 |
-| Live - Basketball | 21 |
-| Live - Hockey | 44 |
-| Live - Other Events | 128 |
-| Live - Soccer | 1 |
-| Movies & Premium | 16 |
+| Live - American Football | 34 |
+| Live - Basketball | 14 |
+| Live - Hockey | 48 |
+| Live - Other Events | 116 |
+| Live - Soccer | 2 |
+| Movies & Premium | 23 |
 | Music | 5 |
 | News & Weather | 38 |
-| Sports | 27 |
+| Sports | 31 |
 
 ### Sources
 
