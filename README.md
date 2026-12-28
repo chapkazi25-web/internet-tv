@@ -1,16 +1,17 @@
 # 📺 IPTV Playlist
 
-## Playlist Log @ 2026-12-28 10:16 UTC
+## Playlist Log @ 2026-12-28 23:56 UTC
 
 ### ✅ Active Streams: 189
-❌ Dead Streams: 5
+❌ Dead Streams: 6
 
-_Skipped 207 dead live-event streams — event links expire when the match ends._
+_Skipped 101 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
+| [Fox Business](https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8) | News & Weather | HTTP Error (404) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
 | [TSN 3](https://cache0.wonvt.st/live/165ku6e0bww1fs0ol7svn/master.m3u8) | Sports | HTTP Error (403) |
 | [TSN 5](https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8) | Sports | HTTP Error (403) |
@@ -34,15 +35,16 @@ output/categories/<category>.m3u
 | Documentary & Reality | 16 |
 | Entertainment | 60 |
 | Kids & Family | 10 |
-| Live - American Football | 51 |
-| Live - Basketball | 25 |
-| Live - Hockey | 28 |
-| Live - Other Events | 112 |
-| Live - Soccer | 12 |
+| Live - American Football | 14 |
+| Live - Basketball | 4 |
+| Live - Hockey | 33 |
+| Live - Other Events | 45 |
+| Live - Soccer | 27 |
+| Live - Tennis | 1 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
-| Sports | 28 |
+| Sports | 27 |
 
 ### Sources
 
