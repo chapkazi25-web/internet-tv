@@ -1,77 +1,57 @@
 #EXTM3U url-tvg="https://s.id/d9sEPG"
-#EXTINF:-1 tvg-chno="370" tvg-id="Soccer.Dummy.us" tvg-name="[Italy Serie B] Cesena vs Pisa (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/99.png" group-title="Live - Soccer",[Italy Serie B] Cesena vs Pisa (FAWA)
+#EXTINF:-1 tvg-chno="368" tvg-id="Live.Event.us" tvg-name="[Basketball Liga ACB] Barcelona vs Real Madrid (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Basketball Liga ACB] Barcelona vs Real Madrid (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/JNNNNAA.m3u8
-#EXTINF:-1 tvg-chno="371" tvg-id="Soccer.Dummy.us" tvg-name="[Italy Serie B] Sampdoria vs Verona (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/99.png" group-title="Live - Soccer",[Italy Serie B] Sampdoria vs Verona (FAWA)
+http://193.47.62.44/hls/7777.m3u8
+#EXTINF:-1 tvg-chno="369" tvg-id="Soccer.Dummy.us" tvg-name="[Italy Serie B] Sampdoria vs Verona (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/99.png" group-title="Live - Soccer",[Italy Serie B] Sampdoria vs Verona (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/SIIIIA.m3u8
-#EXTINF:-1 tvg-chno="372" tvg-id="Live.Event.us" tvg-name="[LaLiga FC Futures] Cuartos de final | DSports 2 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[LaLiga FC Futures] Cuartos de final | DSports 2 (STRMXHD)
+#EXTINF:-1 tvg-chno="370" tvg-id="Live.Event.us" tvg-name="[LaLiga FC Futures] Cuartos de final | DSports 2 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[LaLiga FC Futures] Cuartos de final | DSports 2 (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsports2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsports2/index.m3u8?token=3e788548ea7a9235e6c02aabaa7bc38a4c63f17a-14-1798439415-1798385415
-#EXTINF:-1 tvg-chno="373" tvg-id="Live.Event.us" tvg-name="[LaLiga FC Futures] Fase de grupos | DSports 2 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[LaLiga FC Futures] Fase de grupos | DSports 2 (STRMXHD)
+https://khala.futvivosk.com/global/dsports2/index.m3u8?token=0fd8e83de10104bc50fdc25e442079736e8ed6e5-2a-1798459217-1798405217
+#EXTINF:-1 tvg-chno="371" tvg-id="Live.Event.us" tvg-name="[LaLiga FC Futures] Fase de grupos | DSports 2 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[LaLiga FC Futures] Fase de grupos | DSports 2 (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsports2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsports2/index.m3u8?token=4bebb2b85f9f947546188f716cc9e9f8355800c4-c0-1798439414-1798385414
-#EXTINF:-1 tvg-chno="374" tvg-id="Live.Event.us" tvg-name="[Liga Nacional de Básquet] Ferro vs San Lorenzo | DSports 2 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Liga Nacional de Básquet] Ferro vs San Lorenzo | DSports 2 (STRMXHD)
+https://khala.futvivosk.com/global/dsports2/index.m3u8?token=5ac93d378ad60be3b405d59cb4ab8a672bc4dd9b-c1-1798459216-1798405216
+#EXTINF:-1 tvg-chno="372" tvg-id="Live.Event.us" tvg-name="[Liga Nacional de Básquet] Ferro vs San Lorenzo | DSports 2 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Liga Nacional de Básquet] Ferro vs San Lorenzo | DSports 2 (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsports2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsports2/index.m3u8?token=c26735c097704156d97cbfc43dece66006867f66-5e-1798439423-1798385423
-#EXTINF:-1 tvg-chno="375" tvg-id="Live.Event.us" tvg-name="[Liga Nacional de Básquet] Olímpico vs Quimsa | TyC Sports (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Liga Nacional de Básquet] Olímpico vs Quimsa | TyC Sports (STRMXHD)
+https://khala.futvivosk.com/global/dsports2/index.m3u8?token=9de4f1b26f5aa4614b0ab329343595f671b52af1-b4-1798459224-1798405224
+#EXTINF:-1 tvg-chno="373" tvg-id="Live.Event.us" tvg-name="[Liga Nacional de Básquet] Olímpico vs Quimsa | TyC Sports (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live - Soccer",[Liga Nacional de Básquet] Olímpico vs Quimsa | TyC Sports (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=tycsports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/tycsports/index.m3u8?token=d51e89df513dfe5f2d50805850f609b46e86b116-74-1798425023-1798371023
-#EXTINF:-1 tvg-chno="376" tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Liga 2] Felgueiras vs Academica (FAWA)" tvg-logo="https://files.catbox.moe/s7w0we.png" group-title="Live - Soccer",[Portugal Liga 2] Felgueiras vs Academica (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/RPPPAAAQQQ.m3u8
-#EXTINF:-1 tvg-chno="377" tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Primeira Liga] Santa Clara vs Estrela Estrela (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Portugal Primeira Liga] Santa Clara vs Estrela Estrela (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/JRRRAAAAQ.m3u8
-#EXTINF:-1 tvg-chno="378" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] FC Porto vs Nacional | DSports AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] FC Porto vs Nacional | DSports AR (STRMXHD)
+https://khala.futvivosk.com/global/tycsports/index.m3u8?token=bb1cc3eee66113d35eb0ddf3696a4e6b7f6ba6e5-64-1798444816-1798390816
+#EXTINF:-1 tvg-chno="374" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] FC Porto vs Nacional | DSports AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] FC Porto vs Nacional | DSports AR (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportsar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=0ca0140bbeb71d69586a1cd6f9df26dfbdf2bc61-e5-1798439422-1798385422
-#EXTINF:-1 tvg-chno="379" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] FC Porto vs Nacional | DSports CL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] FC Porto vs Nacional | DSports CL (STRMXHD)
+https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=4cb3b91d5e0d80ab502f67b804b14a117a4946e8-21-1798459223-1798405223
+#EXTINF:-1 tvg-chno="375" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] FC Porto vs Nacional | DSports CL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] FC Porto vs Nacional | DSports CL (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportscl/index.m3u8?token=150cd3777ace895b335af9d8511d191a1dea6e81-5e-1798439420-1798385420
-#EXTINF:-1 tvg-chno="380" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] FC Porto vs Nacional | DSports COL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] FC Porto vs Nacional | DSports COL (STRMXHD)
+https://khala.futvivosk.com/global/dsportscl/index.m3u8?token=5a2b20b9581a7e49ad7b5b196a1a0307d97901ad-0c-1798459221-1798405221
+#EXTINF:-1 tvg-chno="376" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] FC Porto vs Nacional | DSports COL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] FC Porto vs Nacional | DSports COL (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscol
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportscol/index.m3u8?token=ef1c4b58294f55a3c11a749fd6d223f119b98aee-3f-1798439421-1798385421
-#EXTINF:-1 tvg-chno="381" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] FC Porto vs Nacional | DSports PE (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] FC Porto vs Nacional | DSports PE (STRMXHD)
+https://khala.futvivosk.com/global/dsportscol/index.m3u8?token=3045371df65ce7b36c9de80df08ec3bf4c72f745-05-1798459222-1798405222
+#EXTINF:-1 tvg-chno="377" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] FC Porto vs Nacional | DSports PE (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] FC Porto vs Nacional | DSports PE (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportspe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=f704ffe25888c7e9ec1d3b937dff74e869aabe1e-31-1798439419-1798385419
-#EXTINF:-1 tvg-chno="382" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Marítimo vs Sporting Braga | DSports AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Marítimo vs Sporting Braga | DSports AR (STRMXHD)
+https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=36e9b3a3868c8e19940c6009eb68110e9b74edcd-c0-1798459221-1798405221
+#EXTINF:-1 tvg-chno="378" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Marítimo vs Sporting Braga | DSports AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Marítimo vs Sporting Braga | DSports AR (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportsar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=c8060d6213cad388c6ce6954b89dedc3bc0ba5f6-84-1798439418-1798385418
-#EXTINF:-1 tvg-chno="383" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Marítimo vs Sporting Braga | DSports CL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Marítimo vs Sporting Braga | DSports CL (STRMXHD)
+https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=ac783463b05ad72bf4995edf5d03f4779b3c921e-3c-1798459220-1798405220
+#EXTINF:-1 tvg-chno="379" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Marítimo vs Sporting Braga | DSports CL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Marítimo vs Sporting Braga | DSports CL (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportscl/index.m3u8?token=619375f1181e9a2dbeb69e8e7b7d87da5486ada5-5a-1798439416-1798385416
-#EXTINF:-1 tvg-chno="384" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Marítimo vs Sporting Braga | DSports COL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Marítimo vs Sporting Braga | DSports COL (STRMXHD)
+https://khala.futvivosk.com/global/dsportscl/index.m3u8?token=aed5d583482518a6939bc1e8b3cf7d758194a537-3e-1798459218-1798405218
+#EXTINF:-1 tvg-chno="380" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Marítimo vs Sporting Braga | DSports COL (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Marítimo vs Sporting Braga | DSports COL (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportscol
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportscol/index.m3u8?token=820b4237455b194f189e861ce6f5d74ee87f86b6-89-1798439417-1798385417
-#EXTINF:-1 tvg-chno="385" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Marítimo vs Sporting Braga | DSports PE (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Marítimo vs Sporting Braga | DSports PE (STRMXHD)
+https://khala.futvivosk.com/global/dsportscol/index.m3u8?token=3ce6d2d95c860ad6694d8f07cc56399d906a5153-53-1798459219-1798405219
+#EXTINF:-1 tvg-chno="381" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Marítimo vs Sporting Braga | DSports PE (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live - Soccer",[Primeira Liga] Marítimo vs Sporting Braga | DSports PE (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportspe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=af48c9742b70ab8b7b649f941f0c537dee4a3858-8f-1798439415-1798385415
-#EXTINF:-1 tvg-chno="386" tvg-id="Soccer.Dummy.us" tvg-name="[Serie B] Cesena vs Pisa | Fox Soccer Plus (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/99.png" group-title="Live - Soccer",[Serie B] Cesena vs Pisa | Fox Soccer Plus (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=foxsoccerplus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://4.ftlly.com:443/foxsoccerplus/mono.m3u8?token=c1ee593f1d8ff749bb2fb8220f44e8f889344504-6f-1798413309-1798395309
-#EXTINF:-1 tvg-chno="387" tvg-id="Soccer.Dummy.us" tvg-name="[Serie B] Modena vs Palermo | Fox Soccer Plus (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/99.png" group-title="Live - Soccer",[Serie B] Modena vs Palermo | Fox Soccer Plus (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=foxsoccerplus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://14.ftlly.com:443/foxsoccerplus/mono.m3u8?token=8c091c90ff7b16c1a5ea3faa40817618091d0cc0-37-1798413308-1798395308
-#EXTINF:-1 tvg-chno="388" tvg-id="Soccer.Dummy.us" tvg-name="[Serie B] Sampdoria vs Verona | Fox Soccer Plus (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/99.png" group-title="Live - Soccer",[Serie B] Sampdoria vs Verona | Fox Soccer Plus (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=foxsoccerplus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://1.ftlly.com:443/foxsoccerplus/mono.m3u8?token=6c4c67dd1a3b072ae655fb35b9f13c7d420138e7-0-1798413309-1798395309
+https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=ec159a68fdcf196d4c2f4f390c1d5a26682a9294-2d-1798459217-1798405217
