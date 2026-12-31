@@ -1,11 +1,11 @@
 # 📺 IPTV Playlist
 
-## Playlist Log @ 2026-12-31 09:49 UTC
+## Playlist Log @ 2026-12-31 21:01 UTC
 
-### ✅ Active Streams: 173
+### ✅ Active Streams: 224
 ❌ Dead Streams: 11
 
-_Skipped 157 dead live-event streams — event links expire when the match ends._
+_Skipped 67 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
@@ -40,11 +40,10 @@ output/categories/<category>.m3u
 | Documentary & Reality | 16 |
 | Entertainment | 60 |
 | Kids & Family | 10 |
-| Live - American Football | 7 |
-| Live - Basketball | 25 |
-| Live - Hockey | 31 |
-| Live - Other Events | 104 |
-| Live - Soccer | 2 |
+| Live - American Football | 9 |
+| Live - Basketball | 16 |
+| Live - Hockey | 40 |
+| Live - Other Events | 65 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
