@@ -1,27 +1,38 @@
 # 📺 IPTV Playlist
 
-## Playlist Log @ 2027-01-02 09:32 UTC
+## Playlist Log @ 2027-01-02 19:38 UTC
 
-### ✅ Active Streams: 179
-❌ Dead Streams: 28
+### ✅ Active Streams: 210
+❌ Dead Streams: 39
 
-_Skipped 150 dead live-event streams — event links expire when the match ends._
+_Skipped 411 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
 | [Discovery Family Channel](https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8) | Documentary & Reality | HTTP Error (404) |
 | [TLC](https://tvsen6.aynaott.com/tlc_hdASETfbse/index.m3u8) | Documentary & Reality | HTTP Error (404) |
+| [ABC](http://23.237.104.27:8080/USA_ABC/index.m3u8) | Entertainment | URL Error (timed out) |
+| [Comedy Central](http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8) | Entertainment | URL Error (timed out) |
+| [Fox](http://23.237.104.27:8080/USA_FOX/index.m3u8) | Entertainment | URL Error (timed out) |
+| [FX](http://23.237.104.27:8080/USA_FX/index.m3u8) | Entertainment | URL Error (timed out) |
+| [FXX](http://23.237.104.27:8080/USA_FXX/index.m3u8) | Entertainment | URL Error (timed out) |
 | [HGTV](https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8) | Entertainment | HTTP Error (404) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [The Travel Channel](https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8) | Entertainment | HTTP Error (404) |
 | [USA Network](https://tvsen7.aynaott.com/USA/index.m3u8) | Entertainment | HTTP Error (404) |
+| [Nickelodeon](http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8) | Kids & Family | URL Error (timed out) |
 | [AMC](https://tvsen6.aynaott.com/sdgavberybadfty67/index.m3u8) | Movies & Premium | HTTP Error (404) |
+| [Hallmark Channel](http://23.237.104.27:8080/USA_HALLMARK/index.m3u8) | Movies & Premium | URL Error (timed out) |
+| [Lifetime Movie Network](http://23.237.104.27:8080/USA_LMN/index.m3u8) | Movies & Premium | URL Error (timed out) |
 | [MGM+](https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8) | Movies & Premium | HTTP Error (404) |
+| [Starz](http://23.237.104.27:8080/USA_STARZ/index.m3u8) | Movies & Premium | URL Error (timed out) |
 | [AXS TV](https://tvsen6.aynaott.com/axs/index.m3u8) | Music | HTTP Error (404) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
 | [Fox Business](https://tvsen6.aynaott.com/foxbusineSRBT45/index.m3u8) | News & Weather | HTTP Error (404) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
+| [Fox Sports 2](http://23.237.104.27:8080/USA_FS1/index.m3u8) | Sports | URL Error (timed out) |
 | [Golf Channel](https://tvsen6.aynaott.com/golfchavgsgADf/index.m3u8) | Sports | HTTP Error (404) |
+| [NFL Network](http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8) | Sports | URL Error (timed out) |
 | [Sky Sports Action](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94380001.ts) | Sports | HTTP Error (511) |
 | [Sky Sports Cricket](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94390001.ts) | Sports | HTTP Error (511) |
 | [Sky Sports Football](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94410001.ts) | Sports | HTTP Error (511) |
@@ -57,12 +68,11 @@ output/categories/<category>.m3u
 | Documentary & Reality | 16 |
 | Entertainment | 67 |
 | Kids & Family | 11 |
-| Live - American Football | 8 |
-| Live - Basketball | 19 |
-| Live - Hockey | 14 |
-| Live - Other Events | 84 |
-| Live - Soccer | 39 |
-| Live - Tennis | 1 |
+| Live - American Football | 13 |
+| Live - Basketball | 4 |
+| Live - Hockey | 34 |
+| Live - Other Events | 259 |
+| Live - Soccer | 158 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
